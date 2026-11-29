@@ -119,7 +119,7 @@
           </p>
         </div>
 
-        <form class="contact-form" action="mailto:dunandchatelletpierre@gmail.com" method="get" enctype="text/plain">
+        <form class="contact-form" onsubmit="event.preventDefault(); this.querySelector('.form-note').hidden = false;">
           <div class="form-row">
             <label for="subject">Sujet</label>
             <input type="text" id="subject" name="subject" placeholder="Objet de votre message">
@@ -131,6 +131,7 @@
           </div>
 
           <button type="submit" class="btn-primary">Envoyer</button>
+          <p class="form-note" role="status" hidden>Maquette de démonstration : ce formulaire n'envoie aucun message.</p>
         </form>
       </div>
     </section>
@@ -161,7 +162,7 @@
     <div class="footer-bottom">
       <div class="container">
         <img src="Image/NexaWeb-removebg-preview.webp" alt="" loading="lazy">
-        <p>© 2026 NexaWeb – Tous droits réservés.</p>
+        <p>© 2026 NexaWeb, Tous droits réservés.</p>
       </div>
     </div>
   </footer>
