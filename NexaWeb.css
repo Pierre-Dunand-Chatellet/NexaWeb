@@ -1,4 +1,3 @@
-/* reset de base, sinon chaque navigateur applique ses propres marges par défaut */
 * {
   margin: 0;
   padding: 0;
@@ -11,7 +10,7 @@ body {
 
 .header {
   position:fixed;
-  background-color: #000;          /* fond noir */
+  background-color: #000;
   color: #fff;
   top: 0;
   left: 0;
@@ -21,8 +20,6 @@ body {
 }
 
 @media (max-width: 768px) {
-  /* en fixed le header prenait trop de place sur petit écran, du coup
-     je le repasse en static pour libérer l'espace */
   .header {
     position:static
   }
@@ -34,7 +31,7 @@ body {
   padding: 7px 10px;
   display: flex;
   align-items: center;
-  justify-content: space-between;  /* logo à gauche, liens à droite */
+  justify-content: space-between;
 }
 
 .logo img {
@@ -379,9 +376,6 @@ body {
   margin-right: 10px;
 }
 
-/* =====================
-   MENU BURGER
-   ===================== */
 .nav-toggle {
   display: none;
   flex-direction: column;
@@ -402,7 +396,6 @@ body {
   transition: transform 0.3s, opacity 0.3s;
 }
 
-/* État ouvert du burger */
 .nav-toggle.open span:nth-child(1) {
   transform: translateY(7px) rotate(45deg);
 }
@@ -413,12 +406,8 @@ body {
   transform: translateY(-7px) rotate(-45deg);
 }
 
-/* =====================
-   RESPONSIVE — TABLETTE (≤ 768px)
-   ===================== */
 @media (max-width: 768px) {
 
-  /* --- Header & nav burger --- */
   .nav-toggle {
     display: flex;
   }
@@ -451,7 +440,6 @@ body {
     position: relative;
   }
 
-  /* --- Hero --- */
   .hero {
     padding: 70px 20px 60px;
   }
@@ -464,14 +452,12 @@ body {
     font-size: 16px;
   }
 
-  /* --- Services & Works : cartes pleine largeur --- */
   .service-card,
   .work-card {
     min-width: 100%;
     flex: 1 1 100%;
   }
 
-  /* --- About : colonne unique --- */
   .about-inner {
     flex-direction: column;
   }
@@ -482,7 +468,6 @@ body {
     flex: 1 1 100%;
   }
 
-  /* --- Contact : colonne unique --- */
   .contact-inner {
     flex-direction: column;
   }
@@ -493,7 +478,6 @@ body {
     flex: 1 1 100%;
   }
 
-  /* --- Titres de sections --- */
   .services h2,
   .about h2,
   .works h2,
@@ -501,7 +485,6 @@ body {
     font-size: 22px;
   }
 
-  /* --- Footer --- */
   .footer-col {
     min-width: 100%;
     flex: 1 1 100%;
@@ -515,9 +498,6 @@ body {
   }
 }
 
-/* =====================
-   RESPONSIVE — MOBILE (≤ 480px)
-   ===================== */
 @media (max-width: 480px) {
 
   .hero h1 {
