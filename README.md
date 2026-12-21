@@ -5,7 +5,7 @@
 Site vitrine complet d'une agence web fictive : services, présentation, réalisations
 et contact, dans un style minimaliste.
 
-En ligne : https://dunandchatellet.fr/NexaWeb/NexaWeb.html
+Plus en ligne : pour le voir, télécharger le dépôt et ouvrir `NexaWeb.html` dans un navigateur.
 
 ## Comment c'est fait
 
